@@ -18,6 +18,9 @@
 *.dvi
 *.pdf
 *.spl
+*.md
+*.docx
+*.yaml
 
 # BibLaTeX/Biber
 *.blx.bib
