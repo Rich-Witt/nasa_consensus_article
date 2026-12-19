@@ -21,6 +21,8 @@
 *.md
 *.docx
 *.yaml
+tmp/
+*.txt
 
 # BibLaTeX/Biber
 *.blx.bib
